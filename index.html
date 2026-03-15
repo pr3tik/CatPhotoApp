@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CatPhotoApp</title>
+  <style>
+
+    /* ── Reset & Base ── */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #fdf6f0;
+      color: #2c2c2c;
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    header {
+      background-color: #ff6b6b;
+      color: white;
+      text-align: center;
+      padding: 36px 20px;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      letter-spacing: 2px;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.85;
+    }
+
+    /* ── Main Container ── */
+    main {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    /* ── Section Styling ── */
+    section {
+      background-color: #ffffff;
+      border-radius: 12px;
+      padding: 28px;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+    }
+
+    section h2 {
+      font-size: 1.5rem;
+      color: #ff6b6b;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #ffe0e0;
+    }
+
+    section h3 {
+      font-size: 1.1rem;
+      color: #444;
+      margin: 16px 0 10px;
+    }
+
+    section p {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: #555;
+      margin-bottom: 12px;
+    }
+
+    /* ── Links ── */
+    a {
+      color: #ff6b6b;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* ── Images ── */
+    img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 10px;
+      display: block;
+      margin: 16px auto;
+    }
+
+    /* ── Lists ── */
+    ul, ol {
+      padding-left: 24px;
+      color: #555;
+      font-size: 0.95rem;
+      line-height: 2;
+    }
+
+    /* ── Figure & Caption ── */
+    figure {
+      margin: 20px 0;
+      text-align: center;
+    }
+
+    figcaption {
+      font-size: 0.85rem;
+      color: #999;
+      margin-top: 8px;
+      font-style: italic;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 24px;
+      background-color: #ff6b6b;
+      color: white;
+      font-size: 0.85rem;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: underline;
+    }
+
+    /* ── Mobile Responsive ── */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      section {
+        padding: 20px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🐱 CatPhotoApp</h1>
+    <p>Because the internet was made for cats</p>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Cat Photos</h2>
+      <p>Everyone loves 
+        <a href="https://cdn.freecodecamp.org/curriculum/cat-photo-app/running-cats.jpg">
+          cute cats
+        </a> online!
+      </p>
+      <p>See more 
+        <a target="_blank" href="https://freecatphotoapp.com">
+          cat photos
+        </a> in our gallery.
+      </p>
+      <a href="https://freecatphotoapp.com">
+        <img 
+          src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg" 
+          alt="A cute orange cat lying on its back." />
+      </a>
+    </section>
+
+    <section>
+      <h2>Cat Lists</h2>
+
+      <h3>Things cats love:</h3>
+      <ul>
+        <li>catnip</li>
+        <li>laser pointers</li>
+        <li>lasagna</li>
+      </ul>
+
+      <figure>
+        <img 
+          src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/lasagna.jpg" 
+          alt="A slice of lasagna on a plate." />
+        <figcaption>Cats <em>love</em> lasagna.</figcaption>
+      </figure>
+
+      <h3>Top 3 things cats hate:</h3>
+      <ol>
+        <li>flea treatment</li>
+        <li>thunder</li>
+        <li>other cats</li>
+      </ol>
+
+      <figure>
+        <img 
+          src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg" 
+          alt="Two tabby kittens sleeping together on a couch." />
+        <figcaption>Cats <strong>hate</strong> other cats.</figcaption>
+      </figure>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>No Copyright — 
+      <a href="https://www.freecodecamp.org">freeCodeCamp.org</a>
+    </p>
+  </footer>
+
+</body>
+</html
